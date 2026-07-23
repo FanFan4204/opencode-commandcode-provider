@@ -20,7 +20,7 @@
 ### 1. 安裝
 
 ```bash
-opencode plugin commandcode-go-opencode-provider
+opencode plugin @fanfan4204/commandcode-go-opencode-provider
 ```
 
 安裝後會自動註冊所有可用模型。
@@ -47,10 +47,10 @@ opencode plugin commandcode-go-opencode-provider
 
 ```json
 {
-  "plugin": ["commandcode-go-opencode-provider/server"],
+  "plugin": ["@fanfan4204/commandcode-go-opencode-provider/server"],
   "provider": {
     "commandcode": {
-      "npm": "commandcode-go-opencode-provider",
+      "npm": "@fanfan4204/commandcode-go-opencode-provider",
       "name": "Command Code",
       "env": ["COMMANDCODE_API_KEY"]
     }
@@ -88,7 +88,7 @@ COMMANDCODE_API_KEY=your-key opencode
 
 ```bash
 git clone https://github.com/FanFan4204/opencode-commandcode-provider.git
-cd commandcode-go-opencode-provider
+cd opencode-commandcode-provider
 bun install
 ```
 
@@ -96,7 +96,7 @@ bun install
 
 ```json
 {
-  "plugin": ["file:///path/to/commandcode-go-opencode-provider/server"],
+  "plugin": ["file:///path/to/@fanfan4204/commandcode-go-opencode-provider/server"],
   "provider": {
     "commandcode": {
       "npm": "file:///path/to/commandcode-go-opencode-provider",
