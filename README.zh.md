@@ -25,6 +25,12 @@ opencode plugin @fanfan4204/commandcode-go-opencode-provider
 
 安裝後會自動註冊所有可用模型。
 
+> **建議：** 取得最新模型清單（含推理程度 variants），請一併安裝 `command-code` CLI：
+> ```bash
+> npm install -g command-code
+> ```
+> 未安裝時會退回 bundled `models.json`，可能落後於最新版本。
+
 ### 2. 連線
 
 在 opencode 中執行 `/connect`，搜尋 **Command Code**，輸入 API Key：
